@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realtime-audio-chunk-jitter-buf"
+version = "0.1.0"
+description = "Implements adaptive PCM audio chunk jitter buffering with sequence reordering, target playout depth adaptation, packet-loss concealment flagging, and underrun telemetry"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+realtime-audio-chunk-jitter-buf = "realtime_audio_chunk_jitter_buf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["realtime_audio_chunk_jitter_buf*"]
